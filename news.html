@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>AllWell Games - News</title>
+    <link rel="icon" type="image/png" href="logo/logo1.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <header>
+        <nav class="navbar-custom" aria-label="Main Navigation">
+            <div class="logo-wrapper">
+                <a href="#">
+                    <img src="logo/logo1.png" class="logo-image">
+                </a>
+                <div class="logo-info">
+                    <h3 class="logo-title"><strong>ALLWELL </strong> | <span class="text-3d">Games </span> &#127918; </h3>
+                </div>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Toggle navigation menu">
+                ☰
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="store.html">Store</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="support.html">Support</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container py-5 flex-grow-1">
+        <div class="text-center mb-5">
+            <h1 class="display-4 fw-bold text-white">Gaming News & Events</h1>
+            <p class="lighter-fade">Stay updated with the latest games release, Events and global gaming news.</p>
+        </div>
+
+        <div class="row g-4 mb-5">
+            
+            <div class="col-md-6 col-lg-3">
+                <article class="hero-card h-100 d-flex flex-column justify-content-between">
+                    <div>
+                        <span class="badge bg-info text-dark mb-2">Release</span>
+                        <h4 class="h5 text-white">Grand Theft Auto VI</h4>
+                        <p class="lighter-fade small">Target Window: November 19, 2026</p>
+                        <p class="small">The long-awaited next chapter arrives this winter. Prepare your systems for deployment into Leonida.</p>
+                    </div>
+                    <a href="https://www.rockstargames.com/VI" target="_blank" class="game-link mt-3 d-inline-block">Official Site </a>
+                </article>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <article class="hero-card h-100 d-flex flex-column justify-content-between">
+                    <div>
+                        <span class="badge bg-warning text-dark mb-2">Exposition</span>
+                        <h4 class="h5 text-white">Global Events </h4>
+                        <p class="lighter-fade small">Aug - Sept 2026</p>
+                        <p class="small">Major upcoming industry nodes include Gamescom 2026 in Germany followed by the Tokyo Game Show in Japan.</p>
+                    </div>
+                    <a href="https://events.nikkeibp.co.jp/tgs/2026/en/exhibitor/" target="_blank" class="game-link mt-3 d-inline-block">Event Portal </a>
+                </article>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <article class="hero-card h-100 d-flex flex-column justify-content-between">
+                    <div>
+                        <span class="badge bg-danger mb-2">Tournaments</span>
+                        <h4 class="h5 text-white">Dota 2: TI15</h4>
+                        <p class="lighter-fade small">August 13-26, 2026</p>
+                        <p class="small">The International 2026 is officially traveling to Shanghai, China. The battle for the Aegis begins soon.</p>
+                    </div>
+                    <a href="https://www.dota2.com" target="_blank" class="game-link mt-3 d-inline-block">Watch Live </a>
+                </article>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <article class="hero-card h-100 d-flex flex-column justify-content-between">
+                    <div>
+                        <span class="badge bg-primary mb-2">Community</span>
+                        <h4 class="h5 text-white">BlizzCon 2026</h4>
+                        <p class="lighter-fade small">September 12–13, 2026</p>
+                        <p class="small">Live from Anaheim, California. Expect major franchise roadmap definitions and community reveals.</p>
+                    </div>
+                    <a href="https://blizzcon.com" target="_blank" class="game-link mt-3 d-inline-block">Get Passes </a>
+                </article>
+            </div>
+
+        </div>
+
+        <section class="form-container mx-auto mt-5 text-center" style="max-width: 500px;">
+            <h3 class="h4 mb-2 text-white">&#128276; Subscribe for latest News & Updates </h3>
+            <p class="text-muted small mb-4">Get direct patch logs and news notifications dispatched straight to your terminal.</p>
+            
+            <form action="https://formspree.io/f/mdarwkdz" method="POST" id="contactForm" class="d-flex gap-2" novalidate>
+                <input type="email" class="form-control custom-input mb-0" name="subscriber_email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-neon px-4">Join</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p class="mb-0">&copy; 2026 AllWell Games. All Rights Reserved.</p>
+    </footer>
+
+    <script src="JavaScript.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
